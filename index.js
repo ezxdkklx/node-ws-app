@@ -7,8 +7,8 @@ const UUID = process.env.UUID || '5c23fe08-ef9b-4aa6-b46b-4f4300359278';
 
 // 节点列表：部署完成后把两个服务的公开域名填进来
 const NODES = [
-  { host: 'REPLACE_US_DOMAIN', name: '美国加利福尼亚机房' },
-  { host: 'REPLACE_SG_DOMAIN', name: '新加坡机房' },
+  { host: 'us-west-production-597134e3.up.railway.app', name: '美国加利福尼亚机房' },
+  { host: 'singapore-production-1fea1b07.up.railway.app', name: '新加坡机房' },
 ];
 
 function subscription() {
